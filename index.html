@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>其豐企業行 - 挖土機買賣專家 | 專業外匯中古機械</title>
+
+  <meta name="description" content="其豐企業行專營各型挖土機買賣、外匯進口、中古機械收購。提供最優質的挖土機選擇與專業後勤維修支持。">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <style>
+    /* 定義黃黑工業色調 */
+    :root {
+      --safety-yellow: #FFD700; /* 工業黃 */
+      --deep-black: #1A1A1A;    /* 深黑背景 */
+      --coal-black: #333333;    /* 煤黑文字 */
+      --text-white: #FFFFFF;
+    }
+
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    /* 導航列 */
+    .navbar {
+      background-color: var(--deep-black) !important;
+      border-bottom: 3px solid var(--safety-yellow);
+    }
+    .navbar-brand {
+      font-weight: 900;
+      color: var(--safety-yellow) !important;
+      letter-spacing: 2px;
+    }
+    .nav-link {
+      color: var(--text-white) !important;
+      font-weight: 500;
+    }
+    .nav-link:hover {
+      color: var(--safety-yellow) !important;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      min-height: 85vh;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.5)), 
+                  url('https://images.unsplash.com/photo-1580901233033-9c8690226c6d?q=80&w=2070&auto=format&fit=crop'); 
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      color: var(--text-white);
+    }
+
+    .yellow-border-box {
+      border-left: 5px solid var(--safety-yellow);
+      padding-left: 20px;
+    }
+
+    /* 按鈕樣式 */
+    .btn-yellow {
+      background-color: var(--safety-yellow);
+      color: var(--deep-black);
+      font-weight: 800;
+      border: none;
+      padding: 12px 30px;
+      transition: all 0.3s;
+    }
+    .btn-yellow:hover {
+      background-color: #e6c200;
+      transform: scale(1.05);
+    }
+
+    /* 產品展示 */
+    .machine-card {
+      background-color: var(--deep-black);
+      color: var(--text-white);
+      border: none;
+      border-radius: 0; /* 硬派方正風 */
+      transition: all 0.3s;
+    }
+    .machine-card:hover {
+      box-shadow: 0 0 15px var(--safety-yellow);
+    }
+    .card-title {
+      color: var(--safety-yellow);
+      font-weight: 700;
+    }
+    .machine-img {
+      height: 220px;
+      object-fit: cover;
+      filter: grayscale(20%);
+    }
+
+    /* 服務特色 */
+    .feature-icon {
+      font-size: 3rem;
+      color: var(--safety-yellow);
+      margin-bottom: 20px;
+    }
+
+    /* 聯繫表單 */
+    .contact-section {
+      background-color: var(--deep-black);
+      color: var(--text-white);
+      padding: 80px 0;
+    }
+    .form-control {
+      border-radius: 0;
+      border: 1px solid #444;
+      background-color: #222;
+      color: white;
+    }
+    .form-control:focus {
+      background-color: #333;
+      color: white;
+      border-color: var(--safety-yellow);
+      box-shadow: none;
+    }
+
+    footer {
+      background-color: #000;
+      color: #666;
+      border-top: 1px solid var(--coal-black);
+    }
+
+    /* 平滑捲動 */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">其豐企業行 <small class="fs-6 fw-normal">QIFENG</small></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">品牌優勢</a></li>
+          <li class="nav-item"><a class="nav-link" href="#inventory">現貨庫存</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">聯絡我們</a></li>
+          <li class="nav-item"><a class="btn btn-yellow ms-lg-4" href="tel:0912345678">撥打電話</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero-section">
+    <div class="container">
+      <div class="yellow-border-box" data-aos="fade-left">
+        <h2 class="text-uppercase fw-bold mb-0" style="color: var(--safety-yellow);">Professional Machinery</h2>
+        <h1 class="display-2 fw-black mb-4">其豐企業行</h1>
+        <p class="fs-4 mb-5" style="max-width: 600px;">全台專業挖土機買賣、外匯中古機械收購。誠信經營三十年，提供最耐用的重型機具。</p>
+        <a href="#inventory" class="btn btn-yellow btn-lg">查看現貨清單</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-warning py-4">
+    <div class="container">
+      <div class="row text-center fw-bold text-dark">
+        <div class="col-md-4">三十年實務經驗</div>
+        <div class="col-md-4">每台機器 100+ 項檢測</div>
+        <div class="col-md-4">全台快速物流運送</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="inventory" class="py-5 bg-white">
+    <div class="container py-5">
+      <div class="d-flex justify-content-between align-items-end mb-5">
+        <div>
+          <h2 class="fw-bold mb-0">現貨機種展示</h2>
+          <div style="width: 50px; height: 5px; background: var(--safety-yellow); margin-top: 10px;"></div>
+        </div>
+        <p class="text-muted d-none d-md-block">所有機種皆包含專業技師調教</p>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="fade-up">
+          <div class="card machine-card h-100">
+            <img src="https://images.unsplash.com/photo-1541625602330-2277a4c4b28d?q=80&w=800&auto=format" class="card-img-top machine-img" alt="CAT">
+            <div class="card-body">
+              <h5 class="card-title">CATERPILLAR 320D</h5>
+              <p class="small text-white-50">高效能、低油耗，土方工程首選。外匯進口時數低。</p>
+              <hr class="border-secondary">
+              <div class="d-flex justify-content-between">
+                <span>在庫狀態</span>
+                <span class="text-warning">詢價中</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="card machine-card h-100">
+            <img src="https://images.unsplash.com/photo-1579401769188-47702be96677?q=80&w=800&auto=format" class="card-img-top machine-img" alt="KOMATSU">
+            <div class="card-body">
+              <h5 class="card-title">KOMATSU PC55</h5>
+              <p class="small text-white-50">迷你型怪手，適合狹窄巷弄、農園施作。動作靈敏。</p>
+              <hr class="border-secondary">
+              <div class="d-flex justify-content-between">
+                <span>在庫狀態</span>
+                <span class="text-success">現貨</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="card machine-card h-100">
+            <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?q=80&w=800&auto=format" class="card-img-top machine-img" alt="HITACHI">
+            <div class="card-body">
+              <h5 class="card-title">HITACHI ZX200</h5>
+              <p class="small text-white-50">日系經典機種，維修零件充足，耐操好整理。</p>
+              <hr class="border-secondary">
+              <div class="d-flex justify-content-between">
+                <span>在庫狀態</span>
+                <span class="text-warning">詢價中</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-5 mb-5 mb-lg-0" data-aos="fade-right">
+          <h2 class="fw-bold display-5 mb-4">即刻預約看機</h2>
+          <p class="text-white-50 mb-5">我們在全台皆有配合運輸，現場備有多樣機型供試機，專業師傅現場講解性能。</p>
+          
+          <div class="d-flex mb-4">
+            <div class="bg-warning text-dark p-3 me-3"><i class="fas fa-phone-alt fa-lg"></i></div>
+            <div>
+              <p class="mb-0 text-white-50">服務專線</p>
+              <h4 class="fw-bold">0953-956-355</h4>
+            </div>
+          </div>
+          
+          <div class="d-flex">
+            <div class="bg-warning text-dark p-3 me-3"><i class="fas fa-comment-dots fa-lg"></i></div>
+            <div>
+              <p class="mb-0 text-white-50">LINE 線上諮詢</p>
+              <h4 class="fw-bold">ID: qifeng_machine</h4>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="bg-coal p-4 p-md-5 border border-secondary">
+            <form>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label class="form-label">聯絡姓名</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label class="form-label">聯絡電話</label>
+                  <input type="tel" class="form-control" required>
+                </div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">欲尋找機種 (例：200型、小怪...)</label>
+                <input type="text" class="form-control">
+              </div>
+              <div class="mb-4">
+                <label class="form-label">諮詢內容</label>
+                <textarea class="form-control" rows="4"></textarea>
+              </div>
+              <button type="submit" class="btn btn-yellow w-100 py-3">提交諮詢需求</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-5">
+    <div class="container text-center">
+      <h4 class="text-white fw-bold mb-4">其豐企業行</h4>
+      <p class="mb-4">專業中古挖土機買賣 | 外匯精品進口 | 各型機械收購</p>
+      <div class="mb-4">
+        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-2x"></i></a>
+        <a href="#" class="text-warning"><i class="fab fa-line fa-2x"></i></a>
+      </div>
+      <p class="small">© 2026 其豐企業行 版權所有</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+</body>
+</html>
